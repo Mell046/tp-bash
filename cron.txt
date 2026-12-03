@@ -1,0 +1,10 @@
+# Exercice 2.4 - Planification avec cron
+
+# Execution chaque nuit a 2h00
+0 2 * * * /chemin/absolu/backup.sh >> /chemin/absolu/backup.log 2>&1
+
+# Afficher les taches cron
+crontab -l
+
+# Suivre les logs en direct
+tail -f /chemin/absolu/backup.log
